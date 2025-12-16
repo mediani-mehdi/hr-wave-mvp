@@ -31,7 +31,7 @@ import {
   Security,
   Notification,
   Integration,
-} from " @carbon/icons-react";
+} from "@carbon/icons-react";
 
 /** ======================= Local SVG paths (inline) ======================= */
 const svgPaths = {
