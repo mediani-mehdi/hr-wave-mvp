@@ -139,7 +139,7 @@ function SearchContainer({ isCollapsed = false }: { isCollapsed?: boolean }) {
           className={`flex items-center justify-center shrink-0 transition-all duration-500 ${
             isCollapsed ? "p-1" : "px-1"
           }`}
-          style={{ transitionTiming Function: softSpringEasing }}
+          style={{ transitionTimingFunction: softSpringEasing }}
         >
           <div className="size-8 flex items-center justify-center">
             <SearchIcon size={16} className="text-neutral-50" />
